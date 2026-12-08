@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Moonlight Cafe menu inventory">
+  <title>Menu | 🌙 Moonlight Cafe</title>
+  <link rel="icon" type="image/png" href="https://i.postimg.cc/kXCvM8yd/Tonight-s-Moon-moon-beautiful-wow-night-details-NY.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark navbar-moonlight border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="dashboard.html">🌙 Moonlight Cafe</a>
+      <button aria-label="Toggle menu" class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="dashboard.html">📊 Dashboard</a>
+          <a class="nav-link active" href="menu.html">☕ Menu</a>
+          <a class="nav-link" href="orders.html">🧾 Orders</a>
+          <a class="nav-link" href="index.html">🚪 Logout</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <h1 class="fw-bold">☕ Cafe Menu Inventory</h1>
+    <p class="text-muted-silver">Evening signature drinks &amp; desserts</p>
+
+    <div class="card p-3 shadow-sm">
+      <label class="form-label" for="search">Search menu items</label>
+      <input class="form-control mb-3" id="search" placeholder="Search by item, category, or status...">
+      
+      <div class="table-responsive">
+        <table class="table table-striped align-middle mb-0">
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Photo</th>
+              <th scope="col">Item</th>
+              <th scope="col">Category</th>
+              <th scope="col">Price</th>
+              <th scope="col">Servings Left</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>M001</td>
+              <td><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=120&h=120&fit=crop" alt="Midnight Espresso Tonic" class="rounded" width="54" height="54" style="object-fit: cover;"></td>
+              <td>Midnight Espresso Tonic</td>
+              <td>Signature Coffee</td>
+              <td>RM14.00</td>
+              <td>35</td>
+              <td>Available</td>
+            </tr>
+            <tr>
+              <td>M002</td>
+              <td><img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=120&h=120&fit=crop" alt="Moonlight Matcha Latte" class="rounded" width="54" height="54" style="object-fit: cover;"></td>
+              <td>Moonlight Matcha Latte</td>
+              <td>Artisan Tea</td>
+              <td>RM15.00</td>
+              <td>28</td>
+              <td>Available</td>
+            </tr>
+            <tr>
+              <td>M003</td>
+              <td><img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=120&h=120&fit=crop" alt="Burnt Basque Cheesecake" class="rounded" width="54" height="54" style="object-fit: cover;"></td>
+              <td>Burnt Basque Cheesecake</td>
+              <td>Dessert</td>
+              <td>RM18.00</td>
+              <td>10</td>
+              <td>Sold Out</td>
+            </tr>
+            <tr>
+              <td>M004</td>
+              <td><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=120&h=120&fit=crop" alt="Salted Caramel Cold Brew" class="rounded" width="54" height="54" style="object-fit: cover;"></td>
+              <td>Salted Caramel Cold Brew</td>
+              <td>Signature Coffee</td>
+              <td>RM13.50</td>
+              <td>40</td>
+              <td>Available</td>
+            </tr>
+            <tr>
+              <td>M005</td>
+              <td><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=120&h=120&fit=crop" alt="Warm Cinnamon Croissant" class="rounded" width="54" height="54" style="object-fit: cover;"></td>
+              <td>Warm Cinnamon Croissant</td>
+              <td>Pastry</td>
+              <td>RM11.00</td>
+              <td>15</td>
+              <td>Available</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-moonlight border-top text-center text-muted-silver py-4 mt-auto">
+    &copy; 2026 🌙 Moonlight Cafe
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

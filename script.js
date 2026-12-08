@@ -34,7 +34,7 @@ if (canvas && typeof Chart !== 'undefined') {
       labels: ['Jan', 'Feb', 'Mar'],
       datasets: [{
         label: 'Completed Sales (RM)',
-        data: [38, 80, 120], // Jan: RM38 | Feb: RM50 + RM30 = RM 80 | Mar: RM68 + RM52 = RM120 (Total: RM238)
+        data: [39, 74, 122], // Jan: RM39 | Feb: RM44 + RM30 = RM 74 | Mar: RM66 + RM56 = RM122 (Total: RM235)
         backgroundColor: '#FDE68A',
         hoverBackgroundColor: '#EAB308',
         borderRadius: 6
